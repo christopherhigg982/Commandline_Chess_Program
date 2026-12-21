@@ -1,0 +1,43 @@
+# Music Player Module (music_player.py)
+
+Purpose and Functionality
+The music_player.py module is responsible for controlling background music during gameplay. It uses the 
+Pygame library to load, play, and stop audio files selected by the user. This module allows the chess program 
+to provide optional background music without placing the audio playback code directly inside the main program.
+
+Imported Libraries
+The module imports two Python libraries: pygame and random. Pygame provides the audio playback 
+functionality needed to play music, while Random is intended to support future music-shuffling features. 
+Currently, the Random library is imported but is not actively used in this module.
+
+Audio Initialization
+The program uses pygame.mixer.init() to initialize Pygame's audio system. This prepares the program to 
+load and play music files. The initialization occurs when the module is imported, allowing the music playback 
+functions to use the audio system.
+
+Starting Background Music
+The start_music(file_path, mode) function is responsible for loading and playing the music file 
+selected by the user. The file_path parameter identifies the location of the selected audio file, while the 
+mode parameter determines how the music should play.
+
+If the user selects option 1, the program plays the selected music file continuously using 
+pygame.mixer.music.play(-1). The value -1 instructs Pygame to repeat the music indefinitely.
+
+If the user selects option 2, the program currently plays the selected music file once. Although this option is 
+intended to support music shuffling, the shuffle functionality has not yet been implemented.
+
+Stopping Background Music
+The stop_music() function is responsible for stopping the currently playing music. It uses 
+pygame.mixer.music.stop() to end audio playback. The main chess program calls this function when 
+gameplay finishes or the user returns to the main menu.
+
+Current Development Status
+The music player module currently supports loading music files, playing them once, repeating them 
+continuously, and stopping playback. However, the shuffle feature remains under development. The Random 
+library has been imported in preparation for potential future functionality, but no randomization logic has 
+been implemented.
+
+Summary
+Overall, the music_player.py module provides the chess application with a basic background music 
+system. By keeping music playback in a separate module, the program maintains a more organized structure 
+and allows additional audio features to be developed without significantly modifying the main chess application.
