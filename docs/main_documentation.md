@@ -3,7 +3,7 @@
 This document explains the purpose, functionality,
 and design decisions behind the main.py module
 of the Commandline_Chess_Program.
--------------------------------------------------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------------------------------------------
 
 Understanding Main.Py
 Section 1: The ASCII Chess Banner
