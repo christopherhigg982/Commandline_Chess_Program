@@ -1,5 +1,6 @@
 # Commandline_Chess_Program
-This program is a Command Chess program that controls music, player colors, player controls, difficulty level, and AI names
+This program is a Command Chess program that controls music, player colors, player controls, difficulty level, AI names,
+and game mode. An additional option will also be provided eventually so that users can refer to the chess manual.
 
 ---------------------------------------------------------------------------------------------------------------------
 Programmer Name: Shiori 
